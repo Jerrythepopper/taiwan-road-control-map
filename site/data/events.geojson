@@ -1,218 +1,21 @@
 {
   "type": "FeatureCollection",
   "meta": {
-    "generated_at": "2026-12-24T07:13:44+00:00",
+    "generated_at": "2026-12-24T15:34:23+00:00",
     "sources": [
       {
         "name": "TDX 路況資訊v2 Live/News/Highway",
-        "fetched_at": "2026-12-24T07:13:43+00:00",
-        "count": 3
+        "fetched_at": "2026-12-24T15:34:21+00:00",
+        "count": 0
       },
       {
         "name": "scripts/manual_rules.json（人工維護常態規則）",
-        "fetched_at": "2026-12-24T07:13:43+00:00",
+        "fetched_at": "2026-12-24T15:34:21+00:00",
         "count": 1
       }
     ]
   },
   "features": [
-    {
-      "type": "Feature",
-      "properties": {
-        "source_id": "85094",
-        "road": "台21線",
-        "direction": "雙向",
-        "from_km": "6K+600",
-        "to_km": "6K+615",
-        "type": "construction",
-        "status": "active",
-        "title": "台21線雙向6K+600至6K+615福興里路段，於全車道進行公路及橋樑維修改善暨預約災害搶修工程。",
-        "summary": "台21線雙向6K+600至6K+615福興里路段",
-        "description": "台21線雙向6K+600至6K+615福興里路段，自115年12月24日當日8時起至17時止，於全車道進行公路及橋樑維修改善暨預約災害搶修工程，現場交管維持單線雙向機動管制通行，請注意路況並小心駕駛。",
-        "schedule": "",
-        "rules": [],
-        "start_date": "2026-12-24",
-        "end_date": "2026-12-24",
-        "source_name": "公路局即時路況快訊（TDX）",
-        "source_url": "https://168.thb.gov.tw/",
-        "news_category": 4,
-        "parse_warnings": [],
-        "id": "3c6f6016a101",
-        "fetched_at": "2026-12-24T07:13:43+00:00",
-        "geom_precision": "route-interp"
-      },
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            120.876006,
-            24.144491
-          ],
-          [
-            120.875976,
-            24.144377
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "source_id": "85071",
-        "road": "台21線",
-        "direction": "雙向",
-        "from_km": "54K+000",
-        "to_km": "56K+000",
-        "type": "construction",
-        "status": "active",
-        "title": "台21線雙向54K至56K魚池路段，於外車道進行省道號誌及照明維護改善及災害搶修工程，依施作位置現況管制或封閉車道。",
-        "summary": "台21線雙向54K至56K魚池路段",
-        "description": "台21線雙向54K至56K魚池路段，自115年12月24日當日8時起至18時止，於外車道進行省道號誌及照明維護改善及災害搶修工程，依施作位置現況管制或封閉車道，請注意路況並小心駕駛。",
-        "schedule": "",
-        "rules": [],
-        "start_date": "2026-12-24",
-        "end_date": "2026-12-24",
-        "source_name": "公路局即時路況快訊（TDX）",
-        "source_url": "https://168.thb.gov.tw/",
-        "news_category": 4,
-        "parse_warnings": [],
-        "id": "919c643f0504",
-        "fetched_at": "2026-12-24T07:13:43+00:00",
-        "geom_precision": "route-interp"
-      },
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            120.923935,
-            23.919321
-          ],
-          [
-            120.924816,
-            23.918925
-          ],
-          [
-            120.925701,
-            23.918537
-          ],
-          [
-            120.926542,
-            23.918085
-          ],
-          [
-            120.926958,
-            23.917287
-          ],
-          [
-            120.926857,
-            23.916393
-          ],
-          [
-            120.926676,
-            23.915507
-          ],
-          [
-            120.926495,
-            23.914621
-          ],
-          [
-            120.926335,
-            23.913732
-          ],
-          [
-            120.92623,
-            23.912836
-          ],
-          [
-            120.926143,
-            23.911938
-          ],
-          [
-            120.92601,
-            23.911045
-          ],
-          [
-            120.925825,
-            23.91016
-          ],
-          [
-            120.925604,
-            23.909281
-          ],
-          [
-            120.925528,
-            23.908385
-          ],
-          [
-            120.925765,
-            23.90752
-          ],
-          [
-            120.926208,
-            23.906716
-          ],
-          [
-            120.92666,
-            23.905916
-          ],
-          [
-            120.927113,
-            23.905116
-          ],
-          [
-            120.927557,
-            23.904313
-          ],
-          [
-            120.928002,
-            23.903509
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "source_id": "85083",
-        "road": "台21線",
-        "direction": "",
-        "from_km": "61K+000",
-        "to_km": "61K+000",
-        "type": "construction",
-        "status": "active",
-        "title": "台21線南下61K魚池路段，於外車道進行公路及橋梁維修改善及災害搶修工程，不影響道路通行。",
-        "summary": "台21線南下61K魚池路段",
-        "description": "台21線南下61K魚池路段，自115年12月24日當日8時起至18時止，於外車道進行公路及橋梁維修改善及災害搶修工程，不影響道路通行，請注意路況並小心駕駛。",
-        "schedule": "",
-        "rules": [],
-        "start_date": "2026-12-24",
-        "end_date": "2026-12-24",
-        "source_name": "公路局即時路況快訊（TDX）",
-        "source_url": "https://168.thb.gov.tw/",
-        "news_category": 4,
-        "parse_warnings": [],
-        "id": "2c6a8012225b",
-        "fetched_at": "2026-12-24T07:13:43+00:00",
-        "geom_precision": "route-interp"
-      },
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            120.917156,
-            23.871904
-          ],
-          [
-            120.916352,
-            23.871677
-          ],
-          [
-            120.916494,
-            23.870818
-          ]
-        ]
-      }
-    },
     {
       "type": "Feature",
       "properties": {
@@ -243,7 +46,7 @@
         "source_id": "",
         "status": "active",
         "id": "52213d158ad9",
-        "fetched_at": "2026-12-24T07:13:43+00:00",
+        "fetched_at": "2026-12-24T15:34:21+00:00",
         "geom_precision": "route-interp"
       },
       "geometry": {

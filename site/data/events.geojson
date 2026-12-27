@@ -1,16 +1,16 @@
 {
   "type": "FeatureCollection",
   "meta": {
-    "generated_at": "2026-12-26T20:42:30+00:00",
+    "generated_at": "2026-12-27T00:28:58+00:00",
     "sources": [
       {
         "name": "TDX 路況資訊v2 Live/News/Highway",
-        "fetched_at": "2026-12-26T20:42:28+00:00",
+        "fetched_at": "2026-12-27T00:28:56+00:00",
         "count": 1
       },
       {
         "name": "scripts/manual_rules.json（人工維護常態規則）",
-        "fetched_at": "2026-12-26T20:42:28+00:00",
+        "fetched_at": "2026-12-27T00:28:56+00:00",
         "count": 1
       }
     ]
@@ -19,7 +19,7 @@
     {
       "type": "Feature",
       "properties": {
-        "source_id": "85181",
+        "source_id": "85184",
         "road": "台18線",
         "direction": "雙向",
         "from_km": "38K+000",
@@ -40,7 +40,7 @@
           "解析不到日期"
         ],
         "id": "1f32e3245077",
-        "fetched_at": "2026-12-26T20:42:28+00:00",
+        "fetched_at": "2026-12-27T00:28:56+00:00",
         "geom_precision": "route-interp"
       },
       "geometry": {
@@ -2163,7 +2163,7 @@
         "source_id": "",
         "status": "active",
         "id": "52213d158ad9",
-        "fetched_at": "2026-12-26T20:42:28+00:00",
+        "fetched_at": "2026-12-27T00:28:56+00:00",
         "geom_precision": "route-interp"
       },
       "geometry": {

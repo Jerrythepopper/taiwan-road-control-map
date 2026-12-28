@@ -1,16 +1,16 @@
 {
   "type": "FeatureCollection",
   "meta": {
-    "generated_at": "2026-12-28T05:43:46+00:00",
+    "generated_at": "2026-12-28T16:01:50+00:00",
     "sources": [
       {
         "name": "TDX 路況資訊v2 Live/News/Highway",
-        "fetched_at": "2026-12-28T05:43:44+00:00",
-        "count": 15
+        "fetched_at": "2026-12-28T16:01:48+00:00",
+        "count": 8
       },
       {
         "name": "scripts/manual_rules.json（人工維護常態規則）",
-        "fetched_at": "2026-12-28T05:43:44+00:00",
+        "fetched_at": "2026-12-28T16:01:48+00:00",
         "count": 1
       }
     ]
@@ -46,7 +46,7 @@
         "news_category": 4,
         "parse_warnings": [],
         "id": "9e16049cdef1",
-        "fetched_at": "2026-12-28T05:43:44+00:00",
+        "fetched_at": "2026-12-28T16:01:48+00:00",
         "geom_precision": "route-interp"
       },
       "geometry": {
@@ -129,7 +129,7 @@
         "news_category": 4,
         "parse_warnings": [],
         "id": "14f86e53b2ac",
-        "fetched_at": "2026-12-28T05:43:44+00:00",
+        "fetched_at": "2026-12-28T16:01:48+00:00",
         "geom_precision": "route-interp"
       },
       "geometry": {
@@ -216,7 +216,7 @@
         "news_category": 4,
         "parse_warnings": [],
         "id": "1b6c269169da",
-        "fetched_at": "2026-12-28T05:43:44+00:00",
+        "fetched_at": "2026-12-28T16:01:48+00:00",
         "geom_precision": "route-interp"
       },
       "geometry": {
@@ -295,7 +295,7 @@
         "news_category": 4,
         "parse_warnings": [],
         "id": "6b3efea03560",
-        "fetched_at": "2026-12-28T05:43:44+00:00",
+        "fetched_at": "2026-12-28T16:01:48+00:00",
         "geom_precision": "route-interp"
       },
       "geometry": {
@@ -363,7 +363,7 @@
         "news_category": 4,
         "parse_warnings": [],
         "id": "2d0bbe38b136",
-        "fetched_at": "2026-12-28T05:43:44+00:00",
+        "fetched_at": "2026-12-28T16:01:48+00:00",
         "geom_precision": "route-interp"
       },
       "geometry": {
@@ -399,84 +399,6 @@
     {
       "type": "Feature",
       "properties": {
-        "source_id": "85234",
-        "road": "台18線",
-        "direction": "雙向",
-        "from_km": "99K+930",
-        "to_km": "99K+900",
-        "type": "construction",
-        "status": "active",
-        "title": "台18線西向99K+930至99K+900石山引水道入口處路段，於全車道進行邊坡作業。",
-        "summary": "台18線西向99K+930至99K+900石山引水道入口處路段",
-        "description": "台18線西向99K+930至99K+900石山引水道入口處路段，自115年12月28日當日8時起至17時止，於全車道進行邊坡作業，現場交管維持單線雙向機動管制通行，請注意路況並小心駕駛。",
-        "schedule": "",
-        "rules": [],
-        "start_date": "2026-12-28",
-        "end_date": "2026-12-28",
-        "source_name": "公路局即時路況快訊（TDX）",
-        "source_url": "https://168.thb.gov.tw/",
-        "news_category": 4,
-        "parse_warnings": [],
-        "id": "76df532af3e7",
-        "fetched_at": "2026-12-28T05:43:44+00:00",
-        "geom_precision": "route-interp"
-      },
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            120.852323,
-            23.478327
-          ],
-          [
-            120.85219,
-            23.47809
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "source_id": "85235",
-        "road": "台18線",
-        "direction": "雙向",
-        "from_km": "103K+330",
-        "to_km": "103K+310",
-        "type": "construction",
-        "status": "active",
-        "title": "台18線西向103K+330至103K+310玉山國家公園界碑路段，於全車道進行邊坡作業。",
-        "summary": "台18線西向103K+330至103K+310玉山國家公園界碑路段",
-        "description": "台18線西向103K+330至103K+310玉山國家公園界碑路段，自115年12月28日當日8時起至17時止，於全車道進行邊坡作業，現場交管維持單線雙向機動管制通行，請注意路況並小心駕駛。",
-        "schedule": "",
-        "rules": [],
-        "start_date": "2026-12-28",
-        "end_date": "2026-12-28",
-        "source_name": "公路局即時路況快訊（TDX）",
-        "source_url": "https://168.thb.gov.tw/",
-        "news_category": 4,
-        "parse_warnings": [],
-        "id": "342f441b9efc",
-        "fetched_at": "2026-12-28T05:43:44+00:00",
-        "geom_precision": "route-interp"
-      },
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            120.864654,
-            23.475946
-          ],
-          [
-            120.864479,
-            23.476017
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "source_id": "83882",
         "road": "台21線",
         "direction": "雙向",
@@ -496,7 +418,7 @@
         "news_category": 1,
         "parse_warnings": [],
         "id": "e129524e77b2",
-        "fetched_at": "2026-12-28T05:43:44+00:00",
+        "fetched_at": "2026-12-28T16:01:48+00:00",
         "geom_precision": "route-interp"
       },
       "geometry": {
@@ -688,92 +610,6 @@
     {
       "type": "Feature",
       "properties": {
-        "source_id": "85210",
-        "road": "台21線",
-        "direction": "",
-        "from_km": "61K+000",
-        "to_km": "61K+000",
-        "type": "construction",
-        "status": "active",
-        "title": "台21線南下61K魚池路段，於外車道進行護欄重建作業。",
-        "summary": "台21線南下61K魚池路段",
-        "description": "台21線南下61K魚池路段，自115年12月28日當日8時起至18時止，於外車道進行護欄重建作業，採單線機動管制，請注意路況並小心駕駛。",
-        "schedule": "",
-        "rules": [],
-        "start_date": "2026-12-28",
-        "end_date": "2026-12-28",
-        "source_name": "公路局即時路況快訊（TDX）",
-        "source_url": "https://168.thb.gov.tw/",
-        "news_category": 4,
-        "parse_warnings": [],
-        "id": "377b5b01bf90",
-        "fetched_at": "2026-12-28T05:43:44+00:00",
-        "geom_precision": "route-interp"
-      },
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            120.917156,
-            23.871904
-          ],
-          [
-            120.916352,
-            23.871677
-          ],
-          [
-            120.916494,
-            23.870818
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "source_id": "85232",
-        "road": "台21線",
-        "direction": "雙向",
-        "from_km": "73K+100",
-        "to_km": "73K+100",
-        "type": "construction",
-        "status": "active",
-        "title": "台21線北上73K+100大坪林路段，於全車道進行自由型框工程。",
-        "summary": "台21線北上73K+100大坪林路段",
-        "description": "台21線北上73K+100大坪林路段，自115年12月28日當日8時起至17時止，於全車道進行自由型框工程，現場交管維持單線雙向機動管制通行，請注意路況並小心駕駛。",
-        "schedule": "",
-        "rules": [],
-        "start_date": "2026-12-28",
-        "end_date": "2026-12-28",
-        "source_name": "公路局即時路況快訊（TDX）",
-        "source_url": "https://168.thb.gov.tw/",
-        "news_category": 4,
-        "parse_warnings": [],
-        "id": "b5fbc570ea6f",
-        "fetched_at": "2026-12-28T05:43:44+00:00",
-        "geom_precision": "route-interp"
-      },
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            120.882373,
-            23.807581
-          ],
-          [
-            120.881862,
-            23.80697
-          ],
-          [
-            120.881532,
-            23.806223
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "source_id": "85236",
         "road": "台21線",
         "direction": "雙向",
@@ -793,7 +629,7 @@
         "news_category": 4,
         "parse_warnings": [],
         "id": "d6098d3eff87",
-        "fetched_at": "2026-12-28T05:43:44+00:00",
+        "fetched_at": "2026-12-28T16:01:48+00:00",
         "geom_precision": "route-interp"
       },
       "geometry": {
@@ -1769,53 +1605,6 @@
     {
       "type": "Feature",
       "properties": {
-        "source_id": "85230",
-        "road": "台21線",
-        "direction": "雙向",
-        "from_km": "109K+350",
-        "to_km": "109K+350",
-        "type": "construction",
-        "status": "active",
-        "title": "台21線南下109K+350隆華新橋路段，於全車道進行自由型框工程。",
-        "summary": "台21線南下109K+350隆華新橋路段",
-        "description": "台21線南下109K+350隆華新橋路段，自115年12月28日當日8時起至17時止，於全車道進行自由型框工程，現場交管維持單線雙向機動管制通行，請注意路況並小心駕駛。",
-        "schedule": "",
-        "rules": [],
-        "start_date": "2026-12-28",
-        "end_date": "2026-12-28",
-        "source_name": "公路局即時路況快訊（TDX）",
-        "source_url": "https://168.thb.gov.tw/",
-        "news_category": 4,
-        "parse_warnings": [],
-        "id": "e62cd4a49145",
-        "fetched_at": "2026-12-28T05:43:44+00:00",
-        "geom_precision": "route-interp"
-      },
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            120.865513,
-            23.549572
-          ],
-          [
-            120.865374,
-            23.549904
-          ],
-          [
-            120.866162,
-            23.550428
-          ],
-          [
-            120.866557,
-            23.550688
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "road": "台21線",
         "direction": "雙向",
         "from_km": "110K+900",
@@ -1843,7 +1632,7 @@
         "source_id": "",
         "status": "active",
         "id": "52213d158ad9",
-        "fetched_at": "2026-12-28T05:43:44+00:00",
+        "fetched_at": "2026-12-28T16:01:48+00:00",
         "geom_precision": "route-interp"
       },
       "geometry": {
@@ -3227,116 +3016,6 @@
     {
       "type": "Feature",
       "properties": {
-        "source_id": "85229",
-        "road": "台21線",
-        "direction": "雙向",
-        "from_km": "120K+010",
-        "to_km": "120K+700",
-        "type": "construction",
-        "status": "active",
-        "title": "台21線南下120K+010至120K+700信義工務段新中橫工作站路段，於全車道進行自由型框工程。",
-        "summary": "台21線南下120K+010至120K+700信義工務段新中橫工作站路段",
-        "description": "台21線南下120K+010至120K+700信義工務段新中橫工作站路段，自115年12月28日當日8時起至17時止，於全車道進行自由型框工程，現場交管維持單線雙向機動管制通行，請注意路況並小心駕駛。",
-        "schedule": "",
-        "rules": [],
-        "start_date": "2026-12-28",
-        "end_date": "2026-12-28",
-        "source_name": "公路局即時路況快訊（TDX）",
-        "source_url": "https://168.thb.gov.tw/",
-        "news_category": 4,
-        "parse_warnings": [],
-        "id": "26bd7df67ce7",
-        "fetched_at": "2026-12-28T05:43:44+00:00",
-        "geom_precision": "route-interp"
-      },
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            120.912327,
-            23.547041
-          ],
-          [
-            120.912654,
-            23.546307
-          ],
-          [
-            120.913461,
-            23.545826
-          ],
-          [
-            120.914264,
-            23.545328
-          ],
-          [
-            120.914935,
-            23.544753
-          ],
-          [
-            120.915073,
-            23.543867
-          ],
-          [
-            120.915195,
-            23.542979
-          ],
-          [
-            120.91448,
-            23.542726
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "source_id": "85231",
-        "road": "台21線",
-        "direction": "雙向",
-        "from_km": "121K+550",
-        "to_km": "121K+550",
-        "type": "construction",
-        "status": "active",
-        "title": "台21線南下121K+550玉山觀峰景點路段，於全車道進行自由型框工程。",
-        "summary": "台21線南下121K+550玉山觀峰景點路段",
-        "description": "台21線南下121K+550玉山觀峰景點路段，自115年12月28日當日8時起至17時止，於全車道進行自由型框工程，現場交管維持單線雙向機動管制通行，請注意路況並小心駕駛。",
-        "schedule": "",
-        "rules": [],
-        "start_date": "2026-12-28",
-        "end_date": "2026-12-28",
-        "source_name": "公路局即時路況快訊（TDX）",
-        "source_url": "https://168.thb.gov.tw/",
-        "news_category": 4,
-        "parse_warnings": [],
-        "id": "43d8bdf3bd09",
-        "fetched_at": "2026-12-28T05:43:44+00:00",
-        "geom_precision": "route-interp"
-      },
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            120.908259,
-            23.542155
-          ],
-          [
-            120.908127,
-            23.541727
-          ],
-          [
-            120.907851,
-            23.540869
-          ],
-          [
-            120.907566,
-            23.540524
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "source_id": "67297",
         "road": "台21線",
         "direction": "雙向",
@@ -3371,7 +3050,7 @@
         "news_category": 4,
         "parse_warnings": [],
         "id": "4a027115a62a",
-        "fetched_at": "2026-12-28T05:43:44+00:00",
+        "fetched_at": "2026-12-28T16:01:48+00:00",
         "geom_precision": "route-interp"
       },
       "geometry": {

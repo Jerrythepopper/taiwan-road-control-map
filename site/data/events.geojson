@@ -1,16 +1,16 @@
 {
   "type": "FeatureCollection",
   "meta": {
-    "generated_at": "2026-12-30T23:36:33+00:00",
+    "generated_at": "2026-12-31T00:57:09+00:00",
     "sources": [
       {
         "name": "TDX 路況資訊v2 Live/News/Highway",
-        "fetched_at": "2026-12-30T23:36:31+00:00",
+        "fetched_at": "2026-12-31T00:57:07+00:00",
         "count": 10
       },
       {
         "name": "scripts/manual_rules.json（人工維護常態規則）",
-        "fetched_at": "2026-12-30T23:36:31+00:00",
+        "fetched_at": "2026-12-31T00:57:07+00:00",
         "count": 1
       }
     ]
@@ -46,7 +46,7 @@
         "news_category": 4,
         "parse_warnings": [],
         "id": "6b3efea03560",
-        "fetched_at": "2026-12-30T23:36:31+00:00",
+        "fetched_at": "2026-12-31T00:57:07+00:00",
         "geom_precision": "route-interp"
       },
       "geometry": {
@@ -114,7 +114,7 @@
         "news_category": 4,
         "parse_warnings": [],
         "id": "2d0bbe38b136",
-        "fetched_at": "2026-12-30T23:36:31+00:00",
+        "fetched_at": "2026-12-31T00:57:07+00:00",
         "geom_precision": "route-interp"
       },
       "geometry": {
@@ -156,7 +156,7 @@
         "from_km": "106K+330",
         "to_km": "106K+310",
         "type": "construction",
-        "status": "scheduled",
+        "status": "active",
         "title": "台18線西向106K+330至106K+310鹿林山口路段，於內車道進行邊坡作業。",
         "summary": "台18線西向106K+330至106K+310鹿林山口路段",
         "description": "台18線西向106K+330至106K+310鹿林山口路段，自115年12月31日當日8時起至17時止，於內車道進行邊坡作業，現場交管維持單線雙向機動管制通行，請注意路況並小心駕駛。",
@@ -169,7 +169,7 @@
         "news_category": 4,
         "parse_warnings": [],
         "id": "5b04ec6abba1",
-        "fetched_at": "2026-12-30T23:36:31+00:00",
+        "fetched_at": "2026-12-31T00:57:07+00:00",
         "geom_precision": "route-interp"
       },
       "geometry": {
@@ -208,7 +208,7 @@
         "news_category": 1,
         "parse_warnings": [],
         "id": "e129524e77b2",
-        "fetched_at": "2026-12-30T23:36:31+00:00",
+        "fetched_at": "2026-12-31T00:57:07+00:00",
         "geom_precision": "route-interp"
       },
       "geometry": {
@@ -406,7 +406,7 @@
         "from_km": "47K+000",
         "to_km": "69K+000",
         "type": "construction",
-        "status": "scheduled",
+        "status": "active",
         "title": "台21線雙向47K至69K埔里至頭社路段，於全車道進行路容清理工作，依施作位置現況管制或封閉車道",
         "summary": "台21線雙向47K至69K埔里至頭社路段",
         "description": "台21線雙向47K至69K埔里至頭社路段，自115年12月31日當日7時起至17時止，於全車道進行路容清理工作，依施作位置現況管制或封閉車道，請注意路況並小心駕駛。",
@@ -419,7 +419,7 @@
         "news_category": 4,
         "parse_warnings": [],
         "id": "ead18666c19d",
-        "fetched_at": "2026-12-30T23:36:31+00:00",
+        "fetched_at": "2026-12-31T00:57:07+00:00",
         "geom_precision": "route-interp"
       },
       "geometry": {
@@ -1321,7 +1321,7 @@
         "from_km": "61K+000",
         "to_km": "61K+000",
         "type": "construction",
-        "status": "scheduled",
+        "status": "active",
         "title": "台21線南下61K魚池路段，於外側車道進行公路及橋梁維修改善及災害搶修工程。",
         "summary": "台21線南下61K魚池路段",
         "description": "台21線南下61K魚池路段，自115年12月31日當日8時起至18時止，於外側車道進行公路及橋梁維修改善及災害搶修工程，現場採單線機動管制，請注意路況並小心駕駛。",
@@ -1334,7 +1334,7 @@
         "news_category": 4,
         "parse_warnings": [],
         "id": "72200e809b91",
-        "fetched_at": "2026-12-30T23:36:31+00:00",
+        "fetched_at": "2026-12-31T00:57:07+00:00",
         "geom_precision": "route-interp"
       },
       "geometry": {
@@ -1364,7 +1364,7 @@
         "from_km": "77K+590",
         "to_km": "69K+985",
         "type": "construction",
-        "status": "scheduled",
+        "status": "active",
         "title": "台21線北上77K+590至69K+985溪泉石店至頭社派出所路段，於全車道進行工區整理，現場交管維持單線雙向機動管制通行",
         "summary": "台21線北上77K+590至69K+985溪泉石店至頭社派出所路段",
         "description": "台21線北上77K+590至69K+985溪泉石店至頭社派出所路段，自115年12月31日當日8時起至17時止，於全車道進行工區整理，現場交管維持單線雙向機動管制通行，請注意路況並小心駕駛。",
@@ -1377,7 +1377,7 @@
         "news_category": 4,
         "parse_warnings": [],
         "id": "cb8244bbbdcf",
-        "fetched_at": "2026-12-30T23:36:31+00:00",
+        "fetched_at": "2026-12-31T00:57:07+00:00",
         "geom_precision": "route-interp"
       },
       "geometry": {
@@ -1707,7 +1707,7 @@
         "from_km": "109K+350",
         "to_km": "109K+350",
         "type": "construction",
-        "status": "scheduled",
+        "status": "active",
         "title": "台21線南下109K+350愛玉橋路段，於全車道進行邊坡自由型框工程，現場交管維持單線雙向機動管制通行",
         "summary": "台21線南下109K+350愛玉橋路段",
         "description": "台21線南下109K+350愛玉橋路段，自115年12月31日當日8時起至17時止，於全車道進行邊坡自由型框工程，現場交管維持單線雙向機動管制通行，請注意路況並小心駕駛。",
@@ -1720,7 +1720,7 @@
         "news_category": 4,
         "parse_warnings": [],
         "id": "f241dab9e5fd",
-        "fetched_at": "2026-12-30T23:36:31+00:00",
+        "fetched_at": "2026-12-31T00:57:07+00:00",
         "geom_precision": "route-interp"
       },
       "geometry": {
@@ -1775,7 +1775,7 @@
         "source_id": "",
         "status": "active",
         "id": "52213d158ad9",
-        "fetched_at": "2026-12-30T23:36:31+00:00",
+        "fetched_at": "2026-12-31T00:57:07+00:00",
         "geom_precision": "route-interp"
       },
       "geometry": {
@@ -3165,7 +3165,7 @@
         "from_km": "112K+755",
         "to_km": "112K+755",
         "type": "construction",
-        "status": "scheduled",
+        "status": "active",
         "title": "台21線南下112K+755單吉娜橋路段，於全車道進行邊坡自由型框工程，現場交管維持單線雙向機動管制通行",
         "summary": "台21線南下112K+755單吉娜橋路段",
         "description": "台21線南下112K+755單吉娜橋路段，自115年12月31日當日8時起至17時止，於全車道進行邊坡自由型框工程，現場交管維持單線雙向機動管制通行，請注意路況並小心駕駛。",
@@ -3178,7 +3178,7 @@
         "news_category": 4,
         "parse_warnings": [],
         "id": "46c90737abbc",
-        "fetched_at": "2026-12-30T23:36:31+00:00",
+        "fetched_at": "2026-12-31T00:57:07+00:00",
         "geom_precision": "route-interp"
       },
       "geometry": {
@@ -3212,7 +3212,7 @@
         "from_km": "121K+950",
         "to_km": "122K+000",
         "type": "construction",
-        "status": "scheduled",
+        "status": "active",
         "title": "台21線南下121K+950至122K玉山觀峰景點路段，於內車道進行邊坡作業，現場交管維持單線雙向機動管制通行",
         "summary": "台21線南下121K+950至122K玉山觀峰景點路段",
         "description": "台21線南下121K+950至122K玉山觀峰景點路段，自115年12月31日當日8時起至17時止，於內車道進行邊坡作業，現場交管維持單線雙向機動管制通行，請注意路況並小心駕駛。",
@@ -3225,7 +3225,7 @@
         "news_category": 4,
         "parse_warnings": [],
         "id": "b853cd02b335",
-        "fetched_at": "2026-12-30T23:36:31+00:00",
+        "fetched_at": "2026-12-31T00:57:07+00:00",
         "geom_precision": "route-interp"
       },
       "geometry": {
